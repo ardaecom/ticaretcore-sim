@@ -1,0 +1,26 @@
+{
+  "name": "TicaretCore OmniSim — Çok Sektörlü E-Ticaret Simülasyonu",
+  "short_name": "TicaretCore",
+  "description": "Kurulum gerektirmeyen, 1x gerçek zamanlı çok sektörlü e-ticaret yönetim ve ticaret simülasyonu.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0A0D12",
+  "theme_color": "#111827",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
